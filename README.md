@@ -5,7 +5,7 @@
 
 <!-- Custom Brand Hero Banner -->
 <a href="https://meet-parekh-portfolio.pages.dev/">
-  <img width="100%" src="./header.svg" alt="Meet Parekh — Data Science & AI Engineering" />
+  <img width="100%" src="./banner.svg" alt="Meet Parekh — Data Science & AI Engineering" />
 </a>
 
 <br>
