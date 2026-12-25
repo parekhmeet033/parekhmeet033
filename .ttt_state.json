@@ -1,0 +1,10 @@
+{
+  "board": ["", "", "", "", "", "", "", "", ""],
+  "next_turn": "X",
+  "status": "in_progress",
+  "winner": null,
+  "winning_symbol": null,
+  "last_player": null,
+  "recent_moves": [],
+  "leaderboard": {}
+}
