@@ -28,12 +28,6 @@
 
 <br>
 
-<!-- Quick Status Badge -->
-<img src="https://img.shields.io/badge/Gujarat%2C%20India-092923?style=flat-square&labelColor=092923&color=ffcf89" alt="Gujarat, India" />
-
-<br>
-<br>
-
 <!-- Primary Action Links -->
 <a href="https://meet-parekh-portfolio.pages.dev/">
   <img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -50,57 +44,6 @@
 <a href="mailto:parekhmeet033@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
-
-</div>
-
-<br>
-
-<!-- Featured Projects -->
-<div align="center">
-
-## Featured Projects
-
-<samp>
-Selected machine learning, NLP, and full-stack software projects
-</samp>
-
-<br>
-<br>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/parekhmeet033/modelreplay"><b>ModelReplay</b></a><br>
-      <sub>Explainable ML failure simulation, drift diagnosis, and recovery lab built with Python, scikit-learn, and Streamlit.</sub><br><br>
-      <img src="https://img.shields.io/badge/Python-0f766e?style=flat-square" alt="Python" />
-      <img src="https://img.shields.io/badge/scikit--learn-104336?style=flat-square" alt="scikit-learn" />
-      <img src="https://img.shields.io/badge/Explainable%20ML-092923?style=flat-square" alt="Explainable ML" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/parekhmeet033/agriculture-crop-production"><b>Goa Coconut Price Estimator</b></a><br>
-      <sub>Interactive Streamlit estimator comparing four regression models across 9,009 historical agricultural market records.</sub><br><br>
-      <img src="https://img.shields.io/badge/Regression-0f766e?style=flat-square" alt="Regression" />
-      <img src="https://img.shields.io/badge/Pandas-104336?style=flat-square" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Streamlit-092923?style=flat-square" alt="Streamlit" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/parekhmeet033/Sentiment_analysis"><b>ReviewLens</b></a><br>
-      <sub>Movie review sentiment classifier powered by TF-IDF &amp; Logistic Regression (~89% accuracy on 10,000 unseen IMDb reviews).</sub><br><br>
-      <img src="https://img.shields.io/badge/NLP-0f766e?style=flat-square" alt="NLP" />
-      <img src="https://img.shields.io/badge/TF--IDF-104336?style=flat-square" alt="TF-IDF" />
-      <img src="https://img.shields.io/badge/Logistic%20Regression-092923?style=flat-square" alt="Logistic Regression" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/parekhmeet033/Content_pipeline"><b>ContentNova</b></a><br>
-      <sub>Full-stack editorial workflow app helping writers compare AI edits, revisit drafts, and schedule posts cleanly.</sub><br><br>
-      <img src="https://img.shields.io/badge/React-0f766e?style=flat-square" alt="React" />
-      <img src="https://img.shields.io/badge/Node.js-104336?style=flat-square" alt="Node.js" />
-      <img src="https://img.shields.io/badge/PostgreSQL-092923?style=flat-square" alt="PostgreSQL" />
-    </td>
-  </tr>
-</table>
 
 </div>
 
