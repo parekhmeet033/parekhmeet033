@@ -28,9 +28,7 @@
 
 <br>
 
-<!-- Quick Status Badges -->
-<img src="https://img.shields.io/badge/Data%20Science%20%26%20AI-092923?style=flat-square&labelColor=092923&color=83ceb6" alt="Data Science and AI" />
-&nbsp;
+<!-- Quick Status Badge -->
 <img src="https://img.shields.io/badge/Gujarat%2C%20India-092923?style=flat-square&labelColor=092923&color=ffcf89" alt="Gujarat, India" />
 
 <br>
