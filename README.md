@@ -15,7 +15,7 @@
 
 <samp>
   <br>
-  Hi there! I'm <b>Meet Parekh</b> from Ahmedabad, India.
+  Hi there! I'm <b>Meet Parekh</b> from Gujarat, India.
   <br>
   I build explainable ML tools, NLP analyzers, crop price estimators, and full-stack AI apps.
 </samp>
@@ -28,12 +28,10 @@
 
 <br>
 
-<!-- Profile Views & Quick Status Badges -->
-<img src="https://komarev.com/ghpvc/?username=parekhmeet033&style=flat-square&color=104336" alt="Profile views" />
-&nbsp;
+<!-- Quick Status Badges -->
 <img src="https://img.shields.io/badge/Data%20Science%20%26%20AI-092923?style=flat-square&labelColor=092923&color=83ceb6" alt="Data Science and AI" />
 &nbsp;
-<img src="https://img.shields.io/badge/Ahmedabad%2C%20India-092923?style=flat-square&labelColor=092923&color=ffcf89" alt="Ahmedabad, India" />
+<img src="https://img.shields.io/badge/Gujarat%2C%20India-092923?style=flat-square&labelColor=092923&color=ffcf89" alt="Gujarat, India" />
 
 <br>
 <br>
