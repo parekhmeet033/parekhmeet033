@@ -192,14 +192,6 @@ Game ready — **X** moves first! Click any ⬜ cell below to make the opening m
 
 [🆕 Start a new game](https://github.com/parekhmeet033/parekhmeet033/issues/new?title=ttt%7Cnew&body=Just+click+%27Submit+new+issue%27)
 
-**Last few moves**
-
-_No moves yet in this round — claim the first square!_
-
-**🏆 Leaderboard (top 20)**
-
-_Be the first to join the leaderboard!_
-
 <!-- TTT_END -->
 
 <br>

@@ -110,35 +110,7 @@ def render_ttt_block(state: dict, repo_slug: str) -> str:
         "Just hit **Submit new issue** and the board updates automatically!",
         "",
         f"[🆕 Start a new game]({new_game_url})",
-        "",
-        "**Last few moves**",
-        "",
     ]
-
-    recent = state.get("recent_moves") or []
-    if recent:
-        lines.extend(["| Move | Who |", "| ---- | --- |"])
-        for entry in recent[:6]:
-            who = sanitize_username(entry.get("player", ""))
-            lines.append(
-                f"| Cell {entry['cell']} ({entry['symbol']}) | [@{who}](https://github.com/{who}) |"
-            )
-    else:
-        lines.append("_No moves yet in this round — claim the first square!_")
-
-    lines.extend(["", "**🏆 Leaderboard (top 20)**", ""])
-    leaderboard = state.get("leaderboard") or {}
-    if leaderboard:
-        sorted_leaders = sorted(
-            leaderboard.items(),
-            key=lambda kv: (-int(kv[1]), kv[0].lower()),
-        )[:20]
-        lines.extend(["| Moves | Who |", "| ----- | --- |"])
-        for raw_user, count in sorted_leaders:
-            who = sanitize_username(raw_user)
-            lines.append(f"| {count} | [@{who}](https://github.com/{who}) |")
-    else:
-        lines.append("_Be the first to join the leaderboard!_")
 
     return "\n".join(lines)
 
