@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Top Emerald Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=96&color=0:092923,50:0f766e,100:2dd4bf&section=header" alt="Header wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=96&color=0:092923,55:104336,85:568e80,100:83ceb6&section=header" alt="Header wave" />
 
 <!-- Custom Brand Hero Banner -->
 <a href="https://meet-parekh-portfolio.pages.dev/">
@@ -24,14 +24,14 @@
 <br>
 
 <!-- Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=2DD4BF&width=780&size=21&center=true&vCenter=true&lines=Data+Science+%26+AI+Engineering;Explainable+ML+%E2%80%A2+NLP+%E2%80%A2+RAG+Pipelines;Python+%E2%80%A2+scikit-learn+%E2%80%A2+FastAPI+%E2%80%A2+React;Building+ModelReplay%2C+ReviewLens+%26+ContentNova;Open+to+Collaborations+%26+Community+Tic-Tac-Toe!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=83CEB6&width=780&size=21&center=true&vCenter=true&lines=Data+Science+%26+AI+Engineering;Explainable+ML+%E2%80%A2+NLP+%E2%80%A2+RAG+Pipelines;Python+%E2%80%A2+scikit-learn+%E2%80%A2+FastAPI+%E2%80%A2+React;Building+ModelReplay%2C+ReviewLens+%26+ContentNova;Open+to+Collaborations+%26+Community+Tic-Tac-Toe!" alt="Typing SVG" />
 
 <br>
 
 <!-- Profile Views & Quick Status Badges -->
-<img src="https://komarev.com/ghpvc/?username=parekhmeet033&style=flat-square&color=0f766e" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=parekhmeet033&style=flat-square&color=104336" alt="Profile views" />
 &nbsp;
-<img src="https://img.shields.io/badge/Data%20Science%20%26%20AI-092923?style=flat-square&labelColor=092923&color=2dd4bf" alt="Data Science and AI" />
+<img src="https://img.shields.io/badge/Data%20Science%20%26%20AI-092923?style=flat-square&labelColor=092923&color=83ceb6" alt="Data Science and AI" />
 &nbsp;
 <img src="https://img.shields.io/badge/Ahmedabad%2C%20India-092923?style=flat-square&labelColor=092923&color=ffcf89" alt="Ahmedabad, India" />
 
@@ -211,5 +211,5 @@ _Be the first to join the leaderboard!_
 <br>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=88&color=0:092923,50:0f766e,100:2dd4bf&section=footer" alt="Footer wave" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=88&color=0:83ceb6,15:568e80,45:104336,100:092923&section=footer" alt="Footer wave" />
 </div>
